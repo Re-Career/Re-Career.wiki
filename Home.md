@@ -1,4 +1,4 @@
-# ✨ Welcome to the Re-Career wiki! ✨
+✨ Welcome to the Re-Career wiki! ✨
 
 ## 프로젝트 개요 및 목적
 
