@@ -14,6 +14,3 @@
 2. 유저의 성향에 맞는 멘토 추천
 3. 멘티가 멘토를 선택 후. 1:1 커피챗 예약
 4. 멘토는 상담내역 작성, 멘티는 후기 작성
-
-
-API 명세: https://re-career.onrender.com/swagger-ui/index.html#/
