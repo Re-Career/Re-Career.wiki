@@ -6,7 +6,7 @@ Re-Career 백엔드는 GitHub Actions를 사용하여 자동화된 CI/CD 파이�
 
 
 ## CI/CD 파이프라인 설명   
-테스트 파이프라인 (CI)
+**테스트 파이프라인 (CI)**
 
   트리거 조건
   - main 브랜치에 Push될 때
@@ -27,7 +27,7 @@ Re-Career 백엔드는 GitHub Actions를 사용하여 자동화된 CI/CD 파이�
   6. 프로젝트 빌드 (./gradlew build)
   7. 코드 스타일 검사 (./gradlew check)
 
-배포 파이프라인 (CD)
+**배포 파이프라인 (CD)**
 
   트리거 조건
   - GitHub Release가 발행(published)될 때
