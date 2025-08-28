@@ -38,6 +38,5 @@ Re-Career 백엔드는 GitHub Actions를 사용하여 자동화된 CI/CD 파이�
   - Render Deploy Hook URL을 호출하여 배포 트리거
 
 ## 환경별 설정 (dev, prod)   
-backend/src/main/resources 참고
-
-## 트러블슈팅
+- backend/src/main/resources
+- .env.example 파일 참고
