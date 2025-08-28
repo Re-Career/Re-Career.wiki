@@ -1,11 +1,13 @@
 ## 배포 프로세스   
+
+
+
+## CI/CD 파이프라인 설명   
 Re-Career 백엔드는 GitHub Actions를 사용하여 자동화된 CI/CD 파이프라인을 구성하고 있습니다.
 
   - 테스트 파이프라인: backend-test.yaml
   - 배포 파이프라인: backend-deploy.yaml
 
-
-## CI/CD 파이프라인 설명   
 **테스트 파이프라인 (CI)**
 
   트리거 조건
