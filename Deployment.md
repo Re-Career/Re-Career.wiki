@@ -8,6 +8,8 @@ Re-Career 백엔드는 GitHub Actions를 사용하여 자동화된 CI/CD 파이�
   - 테스트 파이프라인: backend-test.yaml
   - 배포 파이프라인: backend-deploy.yaml
 
+
+
 **1. 테스트 파이프라인 (CI)**
 
   트리거 조건
