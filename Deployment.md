@@ -1,4 +1,5 @@
 ## 배포 프로세스   
+<img width="433" height="677" alt="image" src="https://github.com/user-attachments/assets/5bfa6226-27a1-4859-a213-8e29dd1a369c" />
 
 
 
