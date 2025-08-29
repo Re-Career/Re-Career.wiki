@@ -15,16 +15,13 @@
   - JWT: 이후 API 호출을 위한 토큰 기반 인증
   - Spring Security: 전체 보안 프레임워크
 
-**2. 인증 방식 상세**
-
-  2.1 OAuth2 (카카오 로그인)
+**2. OAuth2 인증 방식 상세**
 
   목적: 사용자 신원 확인 및 초기 인증사용 시점: 최초 로그인 시에만
   application-prod.yml spring 참고
  
 
   주요 컴포넌트
-
   1. CustomOAuth2UserService (CustomOAuth2UserService.java)
     - 카카오에서 받은 사용자 정보 처리
     - 신규 사용자 생성 또는 기존 사용자 업데이트
