@@ -65,3 +65,131 @@
 ### 프론트엔드
 
 ## 데이터베이스 ERD
+
+```mermaid
+erDiagram
+    %% 사용자 도메인
+    User {
+        Long id PK
+        String name
+        String email UK
+        String role "MENTOR/MENTEE"
+        String profileImageUrl
+    }
+
+    %% 멘토 프로필 도메인
+    Mentor {
+        Long id PK
+        String description "간단소개"
+        String introduction "상세소개"
+        Boolean isVerified "인증여부"
+        Integer experience "경력년수"
+    }
+
+    MentorCareer {
+        Long id PK
+        String company "회사명"
+        String position "직책"
+        Date startDate
+        Date endDate
+        Boolean isCurrent "현재재직"
+    }
+
+    MentorSkill {
+        Long id PK
+    }
+
+    Skill {
+        Long id PK
+        String name "기술명"
+    }
+
+    %% 세션 및 예약 도메인
+    Session {
+        Long id PK
+        DateTime sessionTime "세션시간"
+        String status "REQUESTED/CONFIRMED/CANCELED/COMPLETED"
+        String menteeFeedback "멘티피드백"
+        String summary "세션요약"
+    }
+
+    AvailableTime {
+        Long id PK
+        DateTime availableTime "가용시간"
+        Boolean isBooked "예약여부"
+    }
+
+    MentorFeedback {
+        Long id PK
+        Integer rating "평점1-5"
+        String comment "피드백내용"
+        Boolean isVisible "공개여부"
+    }
+
+    %% 분류 및 참조 도메인
+    Position {
+        Long id PK
+        String name "직무명"
+        Integer trendRank "트렌드순위"
+        String category "카테고리"
+    }
+
+    Company {
+        Long id PK
+        String name "회사명"
+    }
+
+    Province {
+        Long id PK
+        String name "도/시"
+    }
+
+    City {
+        Long id PK
+        String name "시/군/구"
+    }
+
+    PersonalityTag {
+        Long id PK
+        String name "성격태그"
+    }
+
+    UserPersonalityTag {
+        Long id PK
+    }
+
+    %% 콘텐츠 도메인
+    News {
+        Long id PK
+        String title "제목"
+        String description "설명"
+        String url "뉴스링크"
+        String category "카테고리"
+    }
+
+    %% 핵심 관계
+    User ||--o| Mentor : "멘토등록"
+    User ||--o{ Session : "세션신청"
+    User }o--|| Province : "거주지역"
+    User }o--|| City : "거주도시"
+
+    %% 멘토 프로필 관계
+    Mentor ||--o{ MentorCareer : "경력이력"
+    Mentor ||--o{ MentorSkill : "보유기술"
+    Mentor }o--|| Position : "전문직무"
+    Mentor }o--|| Company : "소속회사"
+    MentorSkill }o--|| Skill : "기술정보"
+
+    %% 세션 관계
+    Mentor ||--o{ Session : "세션제공"
+    Mentor ||--o{ AvailableTime : "가용시간"
+    Mentor ||--o{ MentorFeedback : "받은피드백"
+    User ||--o{ MentorFeedback : "작성피드백"
+
+    %% 지역 관계
+    Province ||--o{ City : "하위도시"
+
+    %% 성격태그 관계
+    User ||--o{ UserPersonalityTag : "성격매칭"
+    PersonalityTag ||--o{ UserPersonalityTag : "태그정보"
+```
