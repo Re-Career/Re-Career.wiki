@@ -4,6 +4,9 @@
 ## 클라우드 아키텍처 다이어그램
 <img width="1283" height="622" alt="image" src="https://github.com/user-attachments/assets/6a703b48-28ea-405a-a19c-39482839f09e" />
 
+## 플로우차트
+![Re:Career 시스템 아키텍처](https://github.com/Re-Career/Re-Career/blob/main/diagram.png?raw=true)
+
 ## 폴더 구조 설명
 ### 백엔드
 
@@ -63,6 +66,80 @@
   - DTO: 데이터 전송 객체
 
 ### 프론트엔드
+
+📁 전체 구조 개요
+
+```
+frontend/
+├── career-web/
+│   ├── src/
+│   │   ├── app/                      # 🎯 Next.js App Router
+│   │   │   ├── (tabs)/              # 🏠 메인 탭 페이지
+│   │   │   ├── actions/             # 🔄 서버 액션
+│   │   │   ├── api/                 # 🌐 API 라우트
+│   │   │   ├── login/               # 🔐 로그인
+│   │   │   ├── mentor/              # 👨‍🏫 멘토
+│   │   │   ├── news/                # 📰 뉴스
+│   │   │   ├── oauth2/              # 🔑 OAuth 처리
+│   │   │   ├── position-detail/     # 💼 직무 상세
+│   │   │   ├── session/             # 💬 세션
+│   │   │   ├── sessions/            # 📋 세션 목록
+│   │   │   ├── settings/            # ⚙️ 설정
+│   │   │   └── sign-up/             # ✍️ 회원가입
+│   │   ├── components/              # 🧩 재사용 컴포넌트
+│   │   │   ├── common/              # 🔧 공통 컴포넌트
+│   │   │   ├── home/                # 🏠 홈 화면
+│   │   │   ├── layout/              # 📐 레이아웃
+│   │   │   ├── matching/            # 🤝 매칭
+│   │   │   ├── mentor/              # 👨‍🏫 멘토 관련
+│   │   │   ├── my-page/             # 👤 마이페이지
+│   │   │   ├── settings/            # ⚙️ 설정
+│   │   │   └── sign-up/             # ✍️ 회원가입
+│   │   ├── hooks/                   # 🎣 커스텀 훅
+│   │   ├── lib/                     # 📚 라이브러리
+│   │   │   ├── constants/           # 📊 상수
+│   │   │   ├── middleware/          # 🛡️ 미들웨어
+│   │   │   └── utils/               # 🔧 유틸리티
+│   │   ├── services/                # 🌐 API 서비스
+│   │   │   ├── client/              # 💻 클라이언트 서비스
+│   │   │   └── server/              # 🖥️ 서버 서비스
+│   │   ├── store/                   # 🗃️ 상태 관리
+│   │   └── types/                   # 📝 타입 정의
+│   ├── public/                      # 📁 정적 파일
+│   ├── package.json                 # 📦 의존성 관리
+│   ├── next.config.ts              # ⚙️ Next.js 설정
+│   └── tsconfig.json               # 🔧 TypeScript 설정
+└── package.json                     # 📦 워크스페이스 설정
+```
+
+🏗️ 아키텍처 패턴
+
+Component-Based Architecture (컴포넌트 기반 아키텍처)
+
+```
+┌─────────────────┐
+│      Pages      │  ← Next.js App Router 페이지
+├─────────────────┤
+│   Components    │  ← 재사용 가능한 UI 컴포넌트
+├─────────────────┤
+│     Hooks       │  ← 커스텀 로직 훅
+├─────────────────┤
+│    Services     │  ← API 통신 레이어
+├─────────────────┤
+│     Store       │  ← 전역 상태 관리
+└─────────────────┘
+```
+
+패키지별 역할 분담
+
+- **app**: Next.js App Router 페이지 및 라우팅
+- **components**: 재사용 가능한 UI 컴포넌트
+- **hooks**: 커스텀 훅 (비즈니스 로직)
+- **services**: API 통신 및 외부 서비스 연동
+- **store**: Zustand 기반 전역 상태 관리
+- **types**: TypeScript 타입 정의
+
+
 
 ## 데이터베이스 ERD
 
